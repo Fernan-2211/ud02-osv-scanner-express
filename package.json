@@ -1,8 +1,9 @@
+
 {
   "name": "ud01-lab01-express",
   "version": "1.0.0",
   "private": true,
-  "description": "Proyecto de an\u00e1lisis de estructura para UD01 LAB01",
+  "description": "Proyecto de análisis de estructura para UD01 LAB01",
   "type": "module",
   "main": "src/server.js",
   "scripts": {
@@ -15,6 +16,9 @@
     "node": ">=22"
   },
   "dependencies": {
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "lodash": "4.17.20",
+    "minimist": "1.2.5",
+    "axios": "1.5.1"
   }
 }
